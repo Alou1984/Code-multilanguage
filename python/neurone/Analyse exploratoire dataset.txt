@@ -1,0 +1,14 @@
+1. Exploratory Data Analysis de dataset
+Objectif :
+- Comprendre du mieux possible nos données (un petit pas en avant vaut mieux qu'un grand pas en arrière)
+- Développer une première stratégie de modélisation
+Checklist de base
+Analyse de Forme :
+- variable target :
+- lignes et colonnes :
+- types de variables :
+- Analyse des valeurs manquantes :
+Analyse de Fond :
+- Visualisation de la target :
+- Signification des variables :
+- Relation Variables / Target :

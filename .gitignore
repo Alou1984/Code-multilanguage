@@ -1,25 +1,60 @@
-# Python
+# Environnements Python
 .venv/
 .venv-1/
 .venv-2/
+venv/
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Variables d'environnement
 .env
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+.git/
+
+# Node.js
+node_modules/
 
 # Rust
 target/
-
-# Node
-node_modules/
 
 # ROS2
 **/build/
 **/install/
 **/log/
 
-# Environnements
-.env
+# Fichiers temporaires
+*.tmp
+*.temp
 
-# IDE
-.vscode/
-.idea/
+# Fichiers système Windows
+Thumbs.db
+Desktop.ini
+# SQLite temporary files
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+
+
+# Python virtual environments
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+
+# SQLite temporary files
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal

@@ -1,0 +1,45 @@
+@startuml
+
+title Diagramme de classes - Conversion CSV vers JSON
+
+class Article {
+    - produit : str
+    - categorie : str
+    - prix_u : float
+    - qte : int
+
+    + __init__(produit, categorie, prix_u, qte)
+    + article_to_dict()
+}
+
+
+class Ticket {
+    - magasin : str
+    - date : str
+    - heure : str
+    - client : int
+    - id_ticket : int
+    - articles : list
+    - nb_articles : int
+
+    + __init__(magasin, date, heure, client, id_ticket)
+    + ajouter_article(article)
+    + ticket_to_dict()
+}
+
+
+class ConvertisseurCSVJSON {
+    - dossier_sortie : str
+
+    + __init__(dossier_sortie)
+    + prix(valeur)
+    + entier(valeur)
+    + lire_csv(fichiers)
+    + regrouper_par_magasin(tickets)
+    + ecrire_json(magasins)
+}
+
+
+Ticket "1" *-- "*" Article : contient
+
+@enduml

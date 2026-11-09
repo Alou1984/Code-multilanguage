@@ -2,5 +2,7 @@
   "python.defaultInterpreterPath": ".venv/Scripts/python.exe",
   "python.analysis.extraPaths": ["./src"],
   "terminal.integrated.defaultProfile.windows": "PowerShell",
-  "python.analysis.excludeLibraryDiagnostics": false
+  "python.analysis.excludeLibraryDiagnostics": false,
+  "python-envs.defaultEnvManager": "ms-python.python:conda",
+  "python-envs.defaultPackageManager": "ms-python.python:conda"
 }
