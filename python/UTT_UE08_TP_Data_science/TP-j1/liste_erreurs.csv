@@ -1,0 +1,11 @@
+﻿Ligne,Colonne,Valeur,Erreur
+176,temperature,0..2,Valeur non numérique
+7042,temperature,0..54,Valeur non numérique
+10058,atemp,0..2576,Valeur non numérique
+3237,humidity,94..0,Valeur non numérique
+9003,humidity,47..0,Valeur non numérique
+9663,humidity,45..0,Valeur non numérique
+13396,humidity,84..0,Valeur non numérique
+13780,humidity,52..0,Valeur non numérique
+8215,vent,8..9981,Valeur non numérique
+11860,vent,12..998,Valeur non numérique

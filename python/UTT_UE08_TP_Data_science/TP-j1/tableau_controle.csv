@@ -1,0 +1,20 @@
+﻿Contrôle,Résultat attendu,Résultat obtenu,Statut
+Valeurs manquantes,0,0,Conforme
+Doublons,0,0,Conforme
+Identifiants uniques,17453,17453,Conforme
+Locations incohérentes,0,0,Conforme
+Dates invalides,0,0,Conforme
+Mois incohérents,0,0,Conforme
+Valeurs catégorielles invalides,0,0,Conforme
+temperature : valeurs non numériques,0,0,Conforme
+atemp : valeurs non numériques,0,0,Conforme
+humidity : valeurs non numériques,0,0,Conforme
+vent : valeurs non numériques,0,0,Conforme
+non_abonnes : valeurs non numériques,0,0,Conforme
+registered : valeurs non numériques,0,0,Conforme
+"Humidity : valeurs hors [0, 100]",0,0,Conforme
+Vent : valeurs négatives,0,0,Conforme
+non_abonnes : valeurs négatives,0,0,Conforme
+non_abonnes : valeurs non entières,0,0,Conforme
+registered : valeurs négatives,0,0,Conforme
+registered : valeurs non entières,0,0,Conforme

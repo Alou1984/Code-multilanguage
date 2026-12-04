@@ -58,3 +58,5 @@ dist/
 *.db-wal
 *.sqlite-shm
 *.sqlite-wal
+# Jupyter checkpoints
+**/.ipynb_checkpoints/
