@@ -60,3 +60,38 @@ dist/
 *.sqlite-wal
 # Jupyter checkpoints
 **/.ipynb_checkpoints/
+
+# Bases de données
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+
+
+# Images PNG du parcours IA
+python/Parcours_complet_IA_notebooks_Jupyter/*.png
+python/Parcours_complet_IA_notebooks_Jupyter/Archives/*.png
+
+# Images PNG du parcours IA
+python/Parcours_complet_IA_notebooks_Jupyter/*.png
+python/Parcours_complet_IA_notebooks_Jupyter/Archives/*.png
+
+# Images PNG du parcours IA
+python/Parcours_complet_IA_notebooks_Jupyter/*.png
+python/Parcours_complet_IA_notebooks_Jupyter/Archives/*.png
+
+# Secrets et environnements
+.env
+.env.*
+!.env.example
+**/.venv/
+**/venv/
+
+# Données et artefacts MLflow locaux
+**/mlflow-data/
+
+# Caches Python
+**/__pycache__/
+**/.pytest_cache/
+
